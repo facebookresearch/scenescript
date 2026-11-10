@@ -9,7 +9,6 @@ import torch
 from src.data.geometries import (
     ALL_ENTITY_CLASSES,
     DoorEntity,
-    get_entity_class_from_string,
     get_entity_class_from_token,
     WallEntity,
     WindowEntity,
